@@ -51,13 +51,6 @@ The images of the ChitroJera dataset are sourced from the `BanglaLekhaCaptions`,
 | Max word count        | 17   | 8    |
 | Min word count        | 3    | 1    |
 
-
-## Methodology Overview
-
-<img src="./assets/modelOverview.PNG" alt="Image Not Found" width = "650"/>
-For the baselines, we consider a dual-encoder-based architecture and the zero-shot performance of LLMs. In the dual-encoder-based model, there are two distinct training stages: pretraining and finetuning. During pretraining, both the image and text are fed into their respective encoders to obtain hidden representations, and a co-attention module is used for modality alignment. For pretraining, we use ITM, MLM, and ITC-based objectives, and during finetuning, a feature aggregation module is incorporated for classification tasks.
-
-
 ## Quick Start
 
  **Pre-trained Multimodal Model** [<img align="center" src="https://colab.research.google.com/assets/colab-badge.svg" />](https://colab.research.google.com/drive/1f6hxAPwqqis9n3i-RFB8ff5mwq_kPk-h?usp=sharing)
